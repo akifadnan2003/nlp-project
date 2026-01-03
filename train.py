@@ -3,7 +3,7 @@ import random
 
 # Simulating hyperparameters
 LEARNING_RATE = 0.001
-EPOCHS = 5
+EPOCHS = 50
 
 print(f"Starting training with LR={LEARNING_RATE}...")
 
