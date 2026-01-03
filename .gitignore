@@ -1,0 +1,13 @@
+# AI & Python Garbage
+__pycache__/
+*.pyc
+
+# Environments
+venv/
+env/
+
+# Data (Too big for Git)
+data/
+
+# Secrets (NEVER commit these)
+.env
